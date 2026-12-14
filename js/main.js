@@ -26,7 +26,7 @@
       "hero.tagline": "İngilizce–Türkçe Çevirmen | Odak: Oyun Yerelleştirme ve Hukuk Çevirisi",
       "hero.taglineAlt": "EN>TR Translator | Focus: Game Localization & Legal Translation",
       "hero.lead":
-        "Kültürel uyarlama (transcreation), terimce tutarlılığı ve bilgisayar destekli çeviri araçlarıyla oyun dünyalarını, resmi belgeleri ve görsel-işitsel içerikleri Türkçeye doğal, akıcı ve kusursuz biçimde aktarıyorum.",
+        "Kültürel uyarlama (transcreation), terimce tutarlılığı ve bilgisayar destekli çeviri araçlarıyla oyun dünyalarını, resmi belgeleri ve görsel-işitsel içerikleri Türkçeye doğal ve akıcı biçimde aktarıyorum.",
       "hero.ctaPortfolio": "Portfolyoyu İncele",
       "hero.ctaContact": "İletişime Geç",
       "hero.metaEduLabel": "Eğitim",
@@ -263,7 +263,7 @@
       "hero.tagline": "EN>TR Translator | Focus: Game Localization & Legal Translation",
       "hero.taglineAlt": "İngilizce–Türkçe Çevirmen | Odak: Oyun Yerelleştirme ve Hukuk Çevirisi",
       "hero.lead":
-        "Delivering culturally resonant transcreation, strict terminology consistency, and CAT-powered workflows for video games, official legal documents, and audiovisual subtitles.",
+        "Through cultural adaptation (transcreation), glossary consistency, and CAT tools, I translate game worlds, official documents, and audiovisual content into natural and fluent Turkish.",
       "hero.ctaPortfolio": "View Portfolio",
       "hero.ctaContact": "Contact Me",
       "hero.metaEduLabel": "Education",

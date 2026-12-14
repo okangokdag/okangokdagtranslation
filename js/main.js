@@ -41,9 +41,9 @@
       "focus.game.title": "Oyun Yerelleştirmesi",
       "focus.game.desc":
         "Oyun içi arayüz (UI) metinleri, diyaloglar ve eşya açıklamaları için kültürel uyarlama (transcreation) çalışmaları yürütüyorum.",
-      "focus.legal.title": "Hukuk ve Resmi Belge Çevirisi",
+      "focus.legal.title": "Hukuk ve Ticari Metin Çevirisi",
       "focus.legal.desc":
-        "Vekaletnameler, sözleşmeler, AB hibe çağrıları ve resmi kurum yazışmalarını yüksek terminoloji tutarlılığıyla çeviriyorum.",
+        "Sözleşmeler, gizlilik metinleri, kurumsal yazışmalar ve başvuru evrakları için anlaşılır, güvenilir ve terim tutarlılığı yüksek çeviriler sunuyorum.",
       "focus.subtitling.title": "Altyazı Çevirisi",
       "focus.subtitling.desc":
         "Zaman kodlama ve okuma hızı (CPS/CPL) kontrolü yaparak SRT/ASS formatında profesyonel altyazılar hazırlıyorum.",
@@ -135,12 +135,12 @@
       "services.s1.qa":
         "Bağlam analizi → Phrase TM/TB eşleştirme → Kültürel uyarlama → Tag & uzunluk QA kontrolü.",
 
-      "services.s2.title": "Hukuk ve Resmi Belge Çevirisi",
+      "services.s2.title": "Hukuk ve Ticari Metin Çevirisi",
       "services.s2.desc":
-        "Kamu kurumları, şirketler ve bireysel başvurular için yüksek doğruluklu ve terminoloji tutarlılığı sağlanmış resmi metin çevirileri yapıyorum.",
-      "services.s2.d1": "Sözleşmeler, vekaletnameler ve dilekçeler",
+        "Şirketler, hukuk büroları ve bireysel başvurular için anlaşılır, gizlilik esasına dayalı ve terminoloji tutarlılığı yüksek ticari ve hukuki metin çevirileri sunuyorum.",
+      "services.s2.d1": "Ticari sözleşmeler, gizlilik politikaları (NDA) ve kullanım koşulları",
       "services.s2.d2": "AB hibe çağrıları, proje taslakları ve eylem planları",
-      "services.s2.d3": "Resmi kurum yazışmaları & çift dilli terimce",
+      "services.s2.d3": "Kurumsal yazışmalar, başvuru evrakları & çift dilli terimce",
       "services.s2.qa":
         "Terim taraması → Hukuki üslup ve format eşleştirme → Sayı/madde doğrulaması → Çift okuma.",
 
@@ -278,9 +278,9 @@
       "focus.game.title": "Game Localization",
       "focus.game.desc":
         "I carry out cultural adaptation (transcreation) for in-game UI texts, character dialogues, and item descriptions.",
-      "focus.legal.title": "Legal & Official Translation",
+      "focus.legal.title": "Legal & Commercial Translation",
       "focus.legal.desc":
-        "I translate powers of attorney, contracts and official correspondence with high terminological consistency.",
+        "I provide clear, reliable, and terminology-consistent translations for contracts, privacy policies, corporate correspondence, and application documents.",
       "focus.subtitling.title": "Audiovisual Subtitling",
       "focus.subtitling.desc":
         "I produce professional subtitles in SRT/ASS formats with precise time-coding and reading speed (CPS/CPL) control.",
@@ -374,10 +374,10 @@
 
       "services.s2.title": "Legal & Official Document Translation",
       "services.s2.desc":
-        "I translate official texts for public institutions, companies, and individual applications with high accuracy and terminological consistency.",
-      "services.s2.d1": "Contracts, Powers of Attorney, and petitions",
+        "I provide clear, confidential, and terminology-consistent commercial and legal translations for companies, law firms, and individual applications.",
+      "services.s2.d1": "Commercial contracts, privacy policies (NDA) & terms of service",
       "services.s2.d2": "EU grant calls, project drafts, and action plans",
-      "services.s2.d3": "Institutional correspondence & bilingual glossaries",
+      "services.s2.d3": "Corporate correspondence, application documents & bilingual glossaries",
       "services.s2.qa":
         "Term extraction → Legal register & formatting parity → Number/clause verification → Proofreading.",
 

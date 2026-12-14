@@ -1024,70 +1024,20 @@
           <!-- Right Column: Project Inquiry Form -->
           <div class="surface-card form-card">
             <h3 class="card-heading" data-i18n="contact.formTitle">Proje Teklifi ve İletişim Formu</h3>
-            <form id="contact-form" novalidate>
-              <div class="form-group">
-                <label for="sender-name" data-i18n="form.nameLabel">Ad Soyad / Kurum *</label>
-                <input
-                  type="text"
-                  id="sender-name"
-                  name="name"
-                  required
-                  autocomplete="name"
-                  placeholder="Örn. Ayşe Yılmaz / Studio Nova"
-                  data-i18n-placeholder="form.namePlaceholder"
-                />
-                <span class="field-error" id="error-name" role="alert"></span>
-              </div>
-
-              <div class="form-group">
-                <label for="sender-email" data-i18n="form.emailLabel">E-posta Adresi *</label>
-                <input
-                  type="email"
-                  id="sender-email"
-                  name="email"
-                  required
-                  autocomplete="email"
-                  placeholder="ornek@kurum.com"
-                  data-i18n-placeholder="form.emailPlaceholder"
-                />
-                <span class="field-error" id="error-email" role="alert"></span>
-              </div>
-
-              <div class="form-group">
-                <label for="service-type" data-i18n="form.serviceLabel">Hizmet Türü *</label>
-                <select id="service-type" name="service" required>
-                  <option value="" disabled selected data-i18n="form.serviceDefault">Bir hizmet seçin...</option>
-                  <option value="Oyun Yerelleştirmesi" data-i18n="form.serviceGame">Oyun Yerelleştirmesi</option>
-                  <option value="Hukuk & Resmi Belge Çevirisi" data-i18n="form.serviceLegal">
-                    Hukuk &amp; Resmi Belge Çevirisi
-                  </option>
-                  <option value="Altyazı Çevirisi" data-i18n="form.serviceSub">Altyazı Çevirisi</option>
-                  <option value="Diğer" data-i18n="form.serviceOther">Diğer</option>
-                </select>
-                <span class="field-error" id="error-service" role="alert"></span>
-              </div>
-
-              <div class="form-group">
-                <label for="project-details" data-i18n="form.detailsLabel">
-                  Proje Detayları &amp; Tahmini Kelime Sayısı *
-                </label>
-                <textarea
-                  id="project-details"
-                  name="details"
-                  rows="4"
-                  required
-                  placeholder="Proje kapsamı, dosya formatı, hedef teslim tarihi ve tahmini kelime/dakika bilgisini paylaşın..."
-                  data-i18n-placeholder="form.detailsPlaceholder"
-                ></textarea>
-                <span class="field-error" id="error-details" role="alert"></span>
-              </div>
-
-              <button type="submit" class="btn btn-primary btn-full" data-i18n="form.submitBtn">
-                Teklif Talebi Gönder
-              </button>
-
-              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
-            </form>
+            <div style="border-radius: 12px; overflow: hidden; margin-top: 12px; border: 1px solid rgba(15, 23, 42, 0.08); background: #ffffff;">
+              <iframe
+                src="https://docs.google.com/forms/d/e/1FAIpQLSe-6CtlSVbUPTUY5ZYkOGaPA78xas5RIr2MFyrEKXAdPOrKuQ/viewform?embedded=true"
+                width="100%"
+                height="780"
+                frameborder="0"
+                marginheight="0"
+                marginwidth="0"
+                style="display: block;"
+                title="Proje Teklifi ve İletişim Formu"
+              >
+                Yükleniyor…
+              </iframe>
+            </div>
           </div>
         </div>
       </div>

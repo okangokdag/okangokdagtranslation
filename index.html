@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Okan Gökdağ — EN>TR Translator & Localization Specialist focusing on Game Localization, Legal & Official Translation, and Audiovisual Subtitling."
+  />
+  <meta name="theme-color" content="#FFFFFF" id="meta-theme-color" />
+  <title>Okan Gökdağ | EN⇄TR Çevirmen &amp; Yerelleştirme Uzmanı</title>
+  <script>
+    try {
+      if (localStorage.getItem("okan_portfolio_theme") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    } catch (_) {}
+  </script>
+
+  <!-- Google Fonts: Inter & Lato -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lato:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Skip to main content for keyboard accessibility -->
+  <a class="skip-link" href="#home" data-i18n="a11y.skip">Ana içeriğe atla</a>
+
+  <!-- =========================================================
+       STICKY NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Okan Gökdağ - Home">
+        <span class="brand-hex" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+            <polygon
+              points="20,2 36,11 36,29 20,38 4,29 4,11"
+              stroke="currentColor"
+              stroke-width="2"
+              fill="var(--tint-bg)"
+            />
+            <text
+              x="20"
+              y="23"
+              text-anchor="middle"
+              fill="var(--text-primary)"
+              font-size="10"
+              font-weight="700"
+              font-family="Inter, sans-serif"
+            >
+              EN⇄TR
+            </text>
+          </svg>
+        </span>
+        <span class="brand-text">OKAN GÖKDAĞ</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-i18n="nav.home">Ana Sayfa</a></li>
+          <li><a href="#about" class="nav-link" data-i18n="nav.about">Hakkımda</a></li>
+          <li><a href="#services" class="nav-link" data-i18n="nav.services">Hizmetler</a></li>
+          <li><a href="#portfolio" class="nav-link" data-i18n="nav.portfolio">Portfolyo</a></li>
+          <li><a href="#tools" class="nav-link" data-i18n="nav.tools">Araçlar</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav.contact">İletişim</a></li>
+        </ul>
+
+        <!-- Header Controls: Language Switcher & Dark Mode Toggle -->
+        <div class="nav-controls">
+          <div class="lang-switch" role="group" aria-label="Language Switcher">
+            <button
+              type="button"
+              class="lang-btn active"
+              data-lang="tr"
+              aria-pressed="true"
+            >
+              TR
+            </button>
+            <span class="lang-divider" aria-hidden="true">/</span>
+            <button
+              type="button"
+              class="lang-btn"
+              data-lang="en"
+              aria-pressed="false"
+            >
+              EN
+            </button>
+          </div>
+          <button
+            type="button"
+            class="theme-toggle"
+            data-theme-toggle
+            aria-label="Koyu temaya geç"
+            title="Koyu temaya geç"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile Controls -->
+      <div class="mobile-controls">
+        <div class="lang-switch lang-switch-mobile" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="tr" aria-pressed="true">TR</button>
+          <span class="lang-divider" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button
+          type="button"
+          class="theme-toggle"
+          data-theme-toggle
+          aria-label="Koyu temaya geç"
+          title="Koyu temaya geç"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Menüyü aç"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link" data-i18n="nav.home">Ana Sayfa</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-i18n="nav.about">Hakkımda</a></li>
+        <li><a href="#services" class="mobile-nav-link" data-i18n="nav.services">Hizmetler</a></li>
+        <li><a href="#portfolio" class="mobile-nav-link" data-i18n="nav.portfolio">Portfolyo</a></li>
+        <li><a href="#tools" class="mobile-nav-link" data-i18n="nav.tools">Araçlar</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">İletişim</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         A. HOME (ANA SAYFA)
+         ========================================================= -->
+    <section id="home" class="section hero-section">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left Column: Identity, Tagline & CTAs -->
+          <div class="hero-content">
+            <div class="hero-eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="hero.locationBadge">Manisa / İzmir, Türkiye · EN ⇄ TR</span>
+            </div>
+
+            <h1 class="hero-title">OKAN GÖKDAĞ</h1>
+
+            <p class="hero-tagline" data-i18n="hero.tagline">
+              İngilizce–Türkçe Çevirmen | Odak: Oyun Yerelleştirme ve Hukuk Çevirisi
+            </p>
+            <p class="hero-tagline-alt" data-i18n="hero.taglineAlt">
+              EN&gt;TR Translator | Focus: Game Localization &amp; Legal Translation
+            </p>
+
+            <p class="hero-lead" data-i18n="hero.lead">
+              Kültürel uyarlama (transcreation), terimce tutarlılığı ve bilgisayar destekli çeviri
+              araçlarıyla oyun dünyalarını, resmi belgeleri ve görsel-işitsel içerikleri Türkçeye
+              doğal, akıcı ve kusursuz biçimde aktarıyorum.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#portfolio" class="btn btn-primary" data-i18n="hero.ctaPortfolio">
+                Portfolyoyu İncele
+              </a>
+              <a href="#contact" class="btn btn-outline" data-i18n="hero.ctaContact">
+                İletişime Geç
+              </a>
+            </div>
+
+            <div class="hero-meta-bar">
+              <div class="meta-chip">
+                <span class="meta-label" data-i18n="hero.metaEduLabel">Eğitim</span>
+                <span class="meta-value" data-i18n="hero.metaEduVal">Dokuz Eylül Üni. · 4. Sınıf</span>
+              </div>
+              <div class="meta-chip">
+                <span class="meta-label" data-i18n="hero.metaLangLabel">Diller</span>
+                <span class="meta-value" data-i18n="hero.metaLangVal">TR (Ana Dil) · EN (B/2C1) · ES (A1/A2)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Portrait Placeholder Frame -->
+          <div class="hero-visual">
+            <div class="portrait-frame">
+              <div class="portrait-glow" aria-hidden="true"></div>
+              <!--
+                ====================================================================
+                LOCAL IMAGE DROP-IN: PROFILE PHOTO
+                Replace / add your portrait photo at: assets/images/profile.jpg
+                Recommended dimensions: 800x960px (or 4:5 portrait ratio)
+                ====================================================================
+              -->
+              <img
+                src="assets/images/profile.jpg"
+                alt="Okan Gökdağ — EN>TR Translator & Localization Specialist"
+                class="portrait-img"
+                data-fallback-target="portrait-fallback"
+              />
+              <div class="portrait-fallback" id="portrait-fallback">
+                <div class="portrait-fallback-ring">
+                  <svg viewBox="0 0 120 120" width="96" height="96" fill="none" aria-hidden="true">
+                    <circle cx="60" cy="60" r="56" stroke="var(--accent-sky)" stroke-width="1.5" stroke-dasharray="6 4" />
+                    <circle cx="60" cy="46" r="18" stroke="var(--accent-cyan)" stroke-width="2" fill="var(--tint-bg)" />
+                    <path
+                      d="M28 96c5-16 18-24 32-24s27 8 32 24"
+                      stroke="var(--accent-cyan)"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      fill="var(--tint-bg)"
+                    />
+                  </svg>
+                </div>
+                <span class="fallback-title">OKAN GÖKDAĞ</span>
+                <span class="fallback-hint" data-i18n="hero.photoHint">
+                  assets/images/profile.jpg
+                </span>
+              </div>
+
+              
+            </div>
+          </div>
+        </div>
+
+        <!-- Focus Areas: 3-Column Card Grid -->
+        <div class="focus-block">
+          <div class="section-heading-compact">
+            <span class="section-kicker" data-i18n="focus.kicker">UZMANLIK ODAĞI</span>
+            <h2 class="section-title-sm" data-i18n="focus.title">Öne Çıkan Uzmanlık Alanları</h2>
+          </div>
+
+          <div class="focus-grid">
+            <!-- Card 1: Game Localization -->
+            <article class="focus-card">
+              <div class="focus-badge-box">
+                <!--
+                  ====================================================================
+                  LOCAL IMAGE DROP-IN: GAME LOCALIZATION BADGE (1:1 aspect ratio)
+                  Place your custom EN ⇄ TR badge at: assets/images/logo-game.png
+                  ====================================================================
+                -->
+                <img
+                  src="assets/images/logo-game.png"
+                  alt="Game Localization EN-TR Badge"
+                  class="focus-badge-img"
+                  data-fallback-target="fallback-logo-game"
+                />
+                <div class="hex-badge-fallback" id="fallback-logo-game" aria-hidden="true">
+                  <svg viewBox="0 0 80 80" width="68" height="68" fill="none">
+                    <polygon
+                      points="40,4 72,22 72,58 40,76 8,58 8,22"
+                      fill="var(--badge-fill)"
+                      stroke="var(--accent-cyan)"
+                      stroke-width="2"
+                    />
+                    <text x="40" y="33" text-anchor="middle" fill="var(--accent-cyan)" font-size="9" font-weight="700" font-family="Inter, sans-serif">EN ⇄ TR</text>
+                    <path d="M27 46h26c3 0 5 3 4 6l-2 5c-1 2-3 3-5 2l-4-3H34l-4 3c-2 1-4 0-5-2l-2-5c-1-3 1-6 4-6z" stroke="var(--text-primary)" stroke-width="1.6" />
+                    <circle cx="47" cy="50" r="1.5" fill="var(--accent-cyan)" />
+                    <path d="M31 50h4M33 48v4" stroke="var(--accent-cyan)" stroke-width="1.5" stroke-linecap="round" />
+                  </svg>
+                </div>
+              </div>
+              <h3 class="focus-title" data-i18n="focus.game.title">Oyun Yerelleştirmesi</h3>
+              <p class="focus-desc" data-i18n="focus.game.desc">
+                Oyun içi arayüz (UI) metinleri, diyaloglar ve eşya açıklamaları için kültürel uyarlama (transcreation) çalışmaları yürütüyorum.
+              </p>
+            </article>
+
+            <!-- Card 2: Legal & Official Translation -->
+            <article class="focus-card">
+              <div class="focus-badge-box">
+                <!--
+                  ====================================================================
+                  LOCAL IMAGE DROP-IN: LEGAL TRANSLATION BADGE (1:1 aspect ratio)
+                  Place your custom EN ⇄ TR badge at: assets/images/logo-legal.png
+                  ====================================================================
+                -->
+                <img
+                  src="assets/images/logo-legal.png"
+                  alt="Legal Translation EN-TR Badge"
+                  class="focus-badge-img"
+                  data-fallback-target="fallback-logo-legal"
+                />
+                <div class="hex-badge-fallback" id="fallback-logo-legal" aria-hidden="true">
+                  <svg viewBox="0 0 80 80" width="68" height="68" fill="none">
+                    <polygon
+                      points="40,4 72,22 72,58 40,76 8,58 8,22"
+                      fill="var(--badge-fill)"
+                      stroke="var(--accent-sky)"
+                      stroke-width="2"
+                    />
+                    <text x="40" y="33" text-anchor="middle" fill="var(--accent-cyan)" font-size="9" font-weight="700" font-family="Inter, sans-serif">EN ⇄ TR</text>
+                    <path d="M40 39v21M29 44h22M32 60h16" stroke="var(--text-primary)" stroke-width="1.6" stroke-linecap="round" />
+                    <path d="M29 44l-4 8h8l-4-8zM51 44l-4 8h8l-4-8z" stroke="var(--accent-cyan)" stroke-width="1.5" stroke-linejoin="round" />
+                  </svg>
+                </div>
+              </div>
+              <h3 class="focus-title" data-i18n="focus.legal.title">Hukuk ve Resmi Belge Çevirisi</h3>
+              <p class="focus-desc" data-i18n="focus.legal.desc">
+                Vekaletnameler, sözleşmeler, AB hibe çağrıları ve resmi kurum yazışmalarını yüksek terminoloji tutarlılığıyla çeviriyorum.
+              </p>
+            </article>
+
+            <!-- Card 3: Audiovisual Subtitling -->
+            <article class="focus-card">
+              <div class="focus-badge-box">
+                <!--
+                  ====================================================================
+                  LOCAL IMAGE DROP-IN: SUBTITLING BADGE (1:1 aspect ratio)
+                  Place your custom EN ⇄ TR badge at: assets/images/logo-subtitling.png
+                  ====================================================================
+                -->
+                <img
+                  src="assets/images/logo-subtitling.png"
+                  alt="Audiovisual Subtitling EN-TR Badge"
+                  class="focus-badge-img"
+                  data-fallback-target="fallback-logo-subtitling"
+                />
+                <div class="hex-badge-fallback" id="fallback-logo-subtitling" aria-hidden="true">
+                  <svg viewBox="0 0 80 80" width="68" height="68" fill="none">
+                    <polygon
+                      points="40,4 72,22 72,58 40,76 8,58 8,22"
+                      fill="var(--badge-fill)"
+                      stroke="var(--accent-cyan)"
+                      stroke-width="2"
+                    />
+                    <text x="40" y="33" text-anchor="middle" fill="var(--accent-cyan)" font-size="9" font-weight="700" font-family="Inter, sans-serif">EN ⇄ TR</text>
+                    <rect x="24" y="42" width="32" height="18" rx="3" stroke="var(--text-primary)" stroke-width="1.6" />
+                    <path d="M29 53h10M43 53h8M29 48h16" stroke="var(--accent-cyan)" stroke-width="1.6" stroke-linecap="round" />
+                  </svg>
+                </div>
+              </div>
+              <h3 class="focus-title" data-i18n="focus.subtitling.title">Altyazı Çevirisi</h3>
+              <p class="focus-desc" data-i18n="focus.subtitling.desc">
+                Zaman kodlama ve okuma hızı (CPS/CPL) kontrolü yaparak SRT/ASS formatında profesyonel altyazılar hazırlıyorum.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         B. ABOUT ME (HAKKIMDA)
+         ========================================================= -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="about.kicker">PROFİL VE DENEYİM</span>
+          <h2 class="section-title" data-i18n="about.title">Hakkımda</h2>
+        </div>
+
+        <!-- Bio & Language Proficiency Two-Column Grid -->
+        <div class="about-grid">
+          <div class="surface-card bio-card">
+            <h3 class="card-heading" data-i18n="about.bioHeading">Akademik &amp; Profesyonel Yaklaşım</h3>
+            <p class="bio-text" data-i18n="about.bio">
+              Merhaba! Ben Okan. Dokuz Eylül Üniversitesi İngilizce Mütercim ve Tercümanlık bölümü 4. sınıf
+              öğrencisiyim. Akademik ve profesyonel çalışmalarımı oyun yerelleştirmesi, hukuk ve resmi belge
+              çevirisi ile görsel-işitsel altyazı üretimi alanlarında yoğunlaştırıyorum. Çeviri çalışmalarımızda
+              sadece dili aktarmakla kalmayıp; kültürel uyarlamayı, terimce tutarlılığını ve Phrase ile Subtitle
+              Edit gibi bilgisayar destekli çeviri araçlarının etkin kullanımını hedefliyorum.
+            </p>
+            <!--
+              ====================================================================
+              LOCAL CV DROP-IN: PDF RESUME
+              Place your CV PDF file at: assets/Okan-Gokdag-CV.pdf
+              ====================================================================
+            -->
+            <div class="bio-actions">
+              <a href="assets/Okan-Gokdag-CV.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span data-i18n="about.downloadCv">Özgeçmişi İndir (PDF)</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="surface-card profile-details-card">
+            <h3 class="card-heading" data-i18n="about.langHeading">Dil Yetkinlikleri &amp; Bilgiler</h3>
+            <ul class="lang-proficiency-list">
+              <li>
+                <div class="lang-row">
+                  <span class="lang-name" data-i18n="about.langTrName">Türkçe</span>
+                  <span class="lang-level" data-i18n="about.langTrLevel">Ana Dil</span>
+                </div>
+                <div class="progress-track" aria-hidden="true">
+                  <div class="progress-fill" style="width: 100%"></div>
+                </div>
+              </li>
+              <li>
+                <div class="lang-row">
+                  <span class="lang-name" data-i18n="about.langEnName">İngilizce</span>
+                  <span class="lang-level" data-i18n="about.langEnLevel">C1+ Akademik ve Profesyonel</span>
+                </div>
+                <div class="progress-track" aria-hidden="true">
+                  <div class="progress-fill" style="width: 92%"></div>
+                </div>
+              </li>
+              <li>
+                <div class="lang-row">
+                  <span class="lang-name" data-i18n="about.langEsName">İspanyolca</span>
+                  <span class="lang-level" data-i18n="about.langEsLevel">Başlangıç Düzeyi</span>
+                </div>
+                <div class="progress-track" aria-hidden="true">
+                  <div class="progress-fill" style="width: 28%"></div>
+                </div>
+              </li>
+            </ul>
+
+            <div class="quick-facts">
+              <div class="fact-item">
+                <span class="fact-label" data-i18n="about.factLocLabel">Konum</span>
+                <span class="fact-value">Manisa / İzmir, Türkiye</span>
+              </div>
+              <div class="fact-item">
+                <span class="fact-label" data-i18n="about.factFocusLabel">Çalışma Çifti</span>
+                <span class="fact-value">EN ⇄ TR</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Timeline -->
+        <div class="subsection">
+          <h3 class="subsection-title" data-i18n="about.expTitle">Deneyim</h3>
+          <div class="timeline">
+            <!-- Timeline Item 1 -->
+            <article class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="surface-card timeline-card">
+                <div class="timeline-top">
+                  <span class="timeline-date" data-i18n="exp.item1.date">Kasım 2026</span>
+                  <span class="timeline-tag" data-i18n="exp.item1.tag">Sözlü İletişim &amp; Saha Operasyonu</span>
+                </div>
+                <h4 class="timeline-org" data-i18n="exp.item1.org">
+                  COEN MICE Etkinlik Ajansı — NATO Edge 2026 (Fuar İzmir)
+                </h4>
+                <p class="timeline-role" data-i18n="exp.item1.role">
+                  Organizasyon ve Saha İletişim Ekibi
+                </p>
+                <p class="timeline-desc" data-i18n="exp.item1.desc">
+                  Uluslararası katılımcılar ile güvenlik, sağlık ve organizasyon birimleri arasında anlık sözlü iletişim (liaison interpreting) desteği sağladım ve saha içi yönlendirme operasyonlarını yürüttüm.
+                </p>
+              </div>
+            </article>
+
+            <!-- Timeline Item 2 -->
+            <article class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="surface-card timeline-card">
+                <div class="timeline-top">
+                  <span class="timeline-date" data-i18n="exp.item2.date">Yaz 2026</span>
+                  <span class="timeline-tag" data-i18n="exp.item2.tag">Resmi Belge &amp; AB Projeleri</span>
+                </div>
+                <h4 class="timeline-org" data-i18n="exp.item2.org">
+                  T.C. Şehzadeler Kaymakamlığı (Manisa)
+                </h4>
+                <p class="timeline-role" data-i18n="exp.item2.role">
+                  Çeviri Stajyeri
+                </p>
+                <p class="timeline-desc" data-i18n="exp.item2.desc">
+                  AB hibe proje taslakları, ilçe afet ve yangın eylem planları, resmi kurum brifing metinleri, tüketici hakları dilekçeleri ve Eurodesk 2026 rehberinin İngilizce-Türkçe çevirilerini gerçekleştirdim; aynı zamanda kurumsal çift dilli terimce derleme çalışmaları yürüttüm.
+                </p>
+              </div>
+            </article>
+
+            <!-- Timeline Item 3 -->
+            <article class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="surface-card timeline-card">
+                <div class="timeline-top">
+                  <span class="timeline-date" data-i18n="exp.item3.date">2026 – Devam Ediyor</span>
+                  <span class="timeline-tag" data-i18n="exp.item3.tag">Akademik Araştırma &amp; Altyazı</span>
+                </div>
+                <h4 class="timeline-org" data-i18n="exp.item3.org">
+                  Lisans Bitirme Projesi — Dokuz Eylül Üniversitesi
+                </h4>
+                <p class="timeline-role" data-i18n="exp.item3.role">
+                  Araştırmacı &amp; Çevirmen
+                </p>
+                <p class="timeline-desc" data-i18n="exp.item3.desc">
+                  Carmen Mangiron'un "Subtitling in Game Localisation: A Descriptive Study" adlı akademik makalesini Türkçeye çeviriyor ve oyun yerelleştirmede altyazı stratejileri üzerine kapsamlı bir çeviri süreci analizi raporu hazırlıyorum.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Education & Certifications Two-Column Grid -->
+        <div class="edu-cert-grid">
+          <!-- Education -->
+          <div class="surface-card edu-card">
+            <h3 class="card-heading" data-i18n="about.eduTitle">Eğitim</h3>
+            <div class="edu-header">
+              <span class="timeline-date" data-i18n="edu.date">2023 – 2027 (Beklenen Mezuniyet)</span>
+              <h4 class="edu-school" data-i18n="edu.school">
+                Dokuz Eylül Üniversitesi — Edebiyat Fakültesi (İzmir)
+              </h4>
+              <p class="edu-degree" data-i18n="edu.degree">
+                İngilizce Mütercim ve Tercümanlık Lisans Programı (4. Sınıf)
+              </p>
+            </div>
+            <div class="coursework-block">
+              <span class="coursework-label" data-i18n="edu.courseLabel">Odak Dersler:</span>
+              <ul class="coursework-tags">
+                <li data-i18n="edu.c1">Hukuk Çevirisi</li>
+                <li data-i18n="edu.c2">Tıp Çevirisi</li>
+                <li data-i18n="edu.c3">Görsel-İşitsel Çeviri (Altyazı)</li>
+                <li data-i18n="edu.c4">Bilgisayar Destekli Çeviri (Phrase)</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Certifications & Training -->
+          <div class="surface-card cert-card">
+            <h3 class="card-heading" data-i18n="about.certTitle">Sertifikalar ve Yetkinlikler</h3>
+            <ul class="cert-list">
+              <li class="cert-item">
+                <span class="cert-year">2026</span>
+                <div>
+                  <strong class="cert-name" data-i18n="cert.c1.title">
+                    NATO Edge 2026 Katılım Sertifikası
+                  </strong>
+                  <span class="cert-issuer" data-i18n="cert.c1.issuer">
+                    COEN MICE Etkinlik Ajansı (Kasım 2026)
+                  </span>
+                </div>
+              </li>
+              <li class="cert-item">
+                <span class="cert-year">2026</span>
+                <div>
+                  <strong class="cert-name" data-i18n="cert.c2.title">
+                    Oyun Yerelleştirme Kariyer Semineri Katılım Belgesi
+                  </strong>
+                  <span class="cert-issuer" data-i18n="cert.c2.issuer">
+                    Etkin Kampüs (2026)
+                  </span>
+                </div>
+              </li>
+              <li class="cert-item">
+                <span class="cert-year">2025</span>
+                <div>
+                  <strong class="cert-name" data-i18n="cert.c3.title">
+                    Future-Proofing the Translation Profession in the AI Era Certification Program
+                  </strong>
+                  <span class="cert-issuer" data-i18n="cert.c3.issuer">
+                    Çevirmenlik Okulu / Cansu Franko (2025)
+                  </span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         C. SERVICES (HİZMETLER)
+         ========================================================= -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="services.kicker">ÇÖZÜMLER &amp; İŞ AKIŞI</span>
+          <h2 class="section-title" data-i18n="services.title">Hizmetler</h2>
+          <p class="section-subtitle" data-i18n="services.subtitle">
+            Her projede alan uzmanlığımla çalışıyor, çok aşamalı kalite kontrol (QA) ve tutarlı terminoloji yönetimiyle ISO 17100 standartlarına uyumlu teslimat sağlıyorum.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1: Game Localization -->
+          <article class="surface-card service-card">
+            <div class="service-top">
+              <span class="service-num">01</span>
+              <span class="service-pair">EN ⇄ TR</span>
+            </div>
+            <h3 class="service-title" data-i18n="services.s1.title">Oyun Yerelleştirmesi</h3>
+            <p class="service-desc" data-i18n="services.s1.desc">
+              Bağımsız ve orta ölçekli oyun projeleri için arayüz sınırlarına tam uyan yaratıcı yerelleştirme ve LQA çalışmaları yürütüyorum.
+            </p>
+            <div class="service-details">
+              <h4 data-i18n="services.deliverablesLabel">Teslimatlar</h4>
+              <ul>
+                <li data-i18n="services.s1.d1">UI metinleri, menüler, tooltip ve öğreticiler</li>
+                <li data-i18n="services.s1.d2">Diyaloglar, hikaye (lore) ve eşya açıklamaları</li>
+                <li data-i18n="services.s1.d3">Karakter sınırı kontrolü &amp; değişken (placeholder) koruması</li>
+              </ul>
+                          </div>
+          </article>
+
+          <!-- Service 2: Legal & Official Translation -->
+          <article class="surface-card service-card">
+            <div class="service-top">
+              <span class="service-num">02</span>
+              <span class="service-pair">EN ⇄ TR</span>
+            </div>
+            <h3 class="service-title" data-i18n="services.s2.title">Hukuk ve Resmi Belge Çevirisi</h3>
+            <p class="service-desc" data-i18n="services.s2.desc">
+              Kamu kurumları, şirketler ve bireysel başvurular için yüksek doğruluklu ve terminoloji tutarlılığı sağlanmış resmi metin çevirileri yapıyorum.
+            </p>
+            <div class="service-details">
+              <h4 data-i18n="services.deliverablesLabel">Teslimatlar</h4>
+              <ul>
+                <li data-i18n="services.s2.d1">Sözleşmeler, vekaletnameler ve dilekçeler</li>
+                                <li data-i18n="services.s2.d3">Resmi kurum yazışmaları &amp; çift dilli terimce</li>
+              </ul>
+                          </div>
+          </article>
+
+          <!-- Service 3: Audiovisual Subtitling -->
+          <article class="surface-card service-card">
+            <div class="service-top">
+              <span class="service-num">03</span>
+              <span class="service-pair">EN ⇄ TR</span>
+            </div>
+            <h3 class="service-title" data-i18n="services.s3.title">Altyazı Çevirisi</h3>
+            <p class="service-desc" data-i18n="services.s3.desc">
+              Oyun fragmanları, belgeseller, eğitim videoları ve dijital içerikler için teknik standartlara tam uyumlu profesyonel altyazılar hazırlıyorum.
+            </p>
+            <div class="service-details">
+              <h4 data-i18n="services.deliverablesLabel">Teslimatlar</h4>
+              <ul>
+                <li data-i18n="services.s3.d1">Hassas zaman kodlama (spotting) ve sahne senkronizasyonu</li>
+                <li data-i18n="services.s3.d2">SRT, ASS ve VTT formatlarında temiz dosya teslimi</li>
+                <li data-i18n="services.s3.d3">Okuma hızı (CPS) ve satır uzunluğu (CPL) optimizasyonu</li>
+              </ul>
+                          </div>
+          </article>
+        </div>
+
+        <!-- ISO 17100 Quality Workflow Steps -->
+        <div class="surface-card iso-workflow-card">
+          <div class="iso-workflow-head">
+            <div>
+              <span class="section-kicker" data-i18n="services.isoKicker">KALİTE STANDARTLARI</span>
+              <h3 class="iso-workflow-title" data-i18n="services.isoTitle">
+                ISO 17100 Uyumlu Çeviri Kalite İş Akışı
+              </h3>
+            </div>
+            <span class="iso-badge" data-i18n="services.isoBadge">ISO 17100 İş Akışı</span>
+          </div>
+
+          <div class="iso-steps-grid">
+            <div class="iso-step">
+              <span class="iso-step-num">01</span>
+              <h4 class="iso-step-title" data-i18n="services.iso1.title">Ön Hazırlık &amp; Terimce</h4>
+              <p class="iso-step-desc" data-i18n="services.iso1.desc">
+                Kaynak metin analizi, dosya hazırlığı, stil kılavuzu ve Phrase TermBase/TM kurulumu.
+              </p>
+            </div>
+            <div class="iso-step">
+              <span class="iso-step-num">02</span>
+              <h4 class="iso-step-title" data-i18n="services.iso2.title">Çeviri &amp; Öz Denetim</h4>
+              <p class="iso-step-desc" data-i18n="services.iso2.desc">
+                Alan odaklı aktarım, kültürel uyarlama ve anlam/bütünlük açısından ilk öz denetim..
+              </p>
+            </div>
+            <div class="iso-step">
+              <span class="iso-step-num">03</span>
+              <h4 class="iso-step-title" data-i18n="services.iso3.title">İki Dilli Revizyon &amp; QA</h4>
+              <p class="iso-step-desc" data-i18n="services.iso3.desc">
+                Kaynak-hedef karşılaştırmalı revizyon, terminoloji tutarlılığı, sayı/tag ve CPS/CPL QA denetimi.
+              </p>
+            </div>
+            <div class="iso-step">
+              <span class="iso-step-num">04</span>
+              <h4 class="iso-step-title" data-i18n="services.iso4.title">Son Doğrulama &amp; Teslimat</h4>
+              <p class="iso-step-desc" data-i18n="services.iso4.desc">
+                Son okuma (proofreading), biçim ve dosya formatı doğrulaması ile temiz proje teslimi.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         D. PORTFOLIO (PORTFOLYO)
+         ========================================================= -->
+   <section id="portfolio" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="portfolio.kicker">SEÇİLİ ÇALIŞMALAR &amp; SUNUMLAR</span>
+          <h2 class="section-title" data-i18n="portfolio.title">Portfolyo</h2>
+          <p class="section-subtitle" data-i18n="portfolio.subtitle">
+            Oyun yerelleştirmesi, görsel-işitsel çeviri ve gönüllülük çalışmaları kapsamında hazırladığım sunumlar ve proje örneklerim.
+          </p>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div class="portfolio-grid" id="portfolio-grid">
+          <!-- Presentation 1: The Last of Us Localization Analysis -->
+          <article class="surface-card portfolio-card">
+            <div class="portfolio-head">
+              <span class="portfolio-badge" data-i18n="portfolio.p1.badge">Oyun Yerelleştirmesi</span>
+              <span class="portfolio-year">2024 – 2025</span>
+            </div>
+            <h3 class="portfolio-title" data-i18n="portfolio.p1.title">
+              The Last of Us: Yerelleştirme ve Çeviri İncelemesi
+            </h3>
+
+            <!-- Embedded Google Slides (16:9 Responsive) -->
+            <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; margin: 16px 0; border: 1px solid rgba(15, 23, 42, 0.1);">
+              <iframe
+                src="https://docs.google.com/presentation/d/e/2PACX-1vQvRdaiInmT4htOJj1mur-XOkh_I9cv2dmNuZjOpa7pyB56Mw34bPbgsLhTznz45A/pubembed?start=false&loop=false&delayms=3000"
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+                allowfullscreen="true"
+                mozallowfullscreen="true"
+                webkitallowfullscreen="true"
+                title="The Last of Us Çeviri Sunumu">
+              </iframe>
+            </div>
+
+           <p class="portfolio-desc" data-i18n="portfolio.p1.desc">
+  2024-2025 Bahar döneminde Bilimsel Yazma Becerisi dersi için arkadaşlarımla hazırladığım "The Last of Us" oyununun Türkçe yerelleştirme süreçlerini, karakter tonu aktarımını, görsel/kültürel uyarlama kararlarını ve oyun içi diyalog çevirisi stratejilerini incelediğimiz sunum çalışmamız.
+</p>
+
+            <div class="glossary-strip">
+              
+              <span class="glossary-chip" data-i18n="portfolio.p1.tag2">Kültürel Uyarlama</span>
+            </div>
+          </article>
+
+          <!-- Presentation 2: Volunteer Teaching Project -->
+          <article class="surface-card portfolio-card">
+            <div class="portfolio-head">
+              <span class="portfolio-badge" data-i18n="portfolio.p2.badge">Gönüllülük & Eğitim</span>
+              <span class="portfolio-year">2026</span>
+            </div>
+           <h3 class="portfolio-title" data-i18n="portfolio.p2.title">
+              Gönüllü Öğretmenlik ve Gönüllülük Çalışmaları Projesi
+            </h3>
+
+            <!-- Embedded Google Slides (16:9 Responsive) -->
+            <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; margin: 16px 0; border: 1px solid rgba(15, 23, 42, 0.1);">
+              <iframe
+                src="https://docs.google.com/presentation/d/e/2PACX-1vQVG6Us8yZNRzeMbZnQ7Z6JI-tXzL7137CeRT8v81f_yEXsO8Ter99MzK_vnUs0Aw/pubembed?start=false&loop=false&delayms=3000"
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+                allowfullscreen="true"
+                mozallowfullscreen="true"
+                webkitallowfullscreen="true"
+                title="Gönüllü Öğretmenlik Sunumu">
+              </iframe>
+            </div>
+
+           <p class="portfolio-desc" data-i18n="portfolio.p2.desc">
+              Gönüllülük Çalışmaları dersi kapsamında dört kişilik bir ekip olarak yürüttüğümüz gönüllü öğretmenlik sürecini, ilkokul öğrencileriyle gerçekleştirdiğimiz eğitim etkinliklerini ve proje çıktılarımızı aktardığımız sunum çalışmamız.
+            </p>
+
+            <div class="glossary-strip">
+              <span class="glossary-chip" data-i18n="portfolio.p2.tag1">Gönüllü Öğretmenlik</span>
+              <span class="glossary-chip" data-i18n="portfolio.p2.tag2">İletişim &amp; Ekip Çalışması</span>
+            </div>
+          </article>
+<!-- Project 3: Audiovisual Translation Reflection Paper -->
+          <article class="surface-card portfolio-card">
+            <div class="portfolio-head">
+              <span class="portfolio-badge" data-i18n="portfolio.p3.badge">Görsel-İşitsel Çeviri</span>
+              <span class="portfolio-year">TR → EN · SRT</span>
+            </div>
+            <h3 class="portfolio-title" data-i18n="portfolio.p3.title">
+              Görsel-İşitsel Çeviri Analizi: Dizi ve Belgesel Altyazı Stratejileri
+            </h3>
+            <p class="portfolio-desc" data-i18n="portfolio.p3.desc">
+              Multimedya Çeviri Çalışmaları dersi kapsamında "Bir Başkadır" dizisi ve "Doğadaki İnsan" belgeselinden kırptığım 4'er dakikalık kesitlere hazırladığım İngilizce altyazıların; kültürel aktarım, okuma hızı (CPS/CPL) ve ekrana sığdırma stratejileri üzerine karşılaştırmalı analizim.
+            </p>
+
+            <!-- Side-by-side TR / EN Translation Examples -->
+            <div class="snippet-box">
+              <div class="snippet-col">
+                <span class="snippet-lang" data-i18n="portfolio.p3.srcLabel">TR · Kaynak Replikler</span>
+                <p>
+                  • "Hoca muhabbeti herhalde."<br />
+                  • "Gencecik, tablo gibi kızın suratı."<br />
+                  • "Bu da sizi üşütür."<br />
+                  • [Arka Plan] Bağış Kutusu
+                </p>
+              </div>
+              <div class="snippet-col">
+                <span class="snippet-lang" data-i18n="portfolio.p3.tgtLabel">EN · Çeviri Kararlarım</span>
+                <p>
+                  • "I guess it's the one about the hodja."<br />
+                  • "The girl has a youthful, picturesque face."<br />
+                  • "And this makes you chilled."<br />
+                  • (Donation Box)
+                </p>
+              </div>
+            </div>
+
+            <div class="glossary-strip">
+              <span class="glossary-chip" data-i18n="portfolio.p3.tag1">Kültürel Aktarım</span>
+              <span class="glossary-chip" data-i18n="portfolio.p3.tag2">Zaman Kodlama &amp; CPS/CPL</span>
+            </div>
+          </article>
+<!-- Project 4: NATO Edge 2026 Operations & Liaison Interpreting -->
+          <article class="surface-card portfolio-card">
+            <div class="portfolio-head">
+              <span class="portfolio-badge" data-i18n="portfolio.p4.badge">Uluslararası Etkinlik &amp; İrtibat</span>
+              <span class="portfolio-year">Kasım 2026 · İzmir</span>
+            </div>
+            <h3 class="portfolio-title" data-i18n="portfolio.p4.title">
+              NATO Edge 2026: Operasyon ve Saha İrtibat Desteği
+            </h3>
+            <div style="border-radius: 12px; overflow: hidden; margin: 12px 0; border: 1px solid rgba(15, 23, 42, 0.08); aspect-ratio: 16 / 10;">
+              <img
+                src="assets/images/nato-edge-2026.jpg"
+                alt="Okan Gökdağ - NATO Edge 2026"
+                style="width: 100%; height: 100%; object-fit: cover; object-position: center 68%; display: block;"
+              />
+            </div>
+            <p class="portfolio-desc" data-i18n="portfolio.p4.desc">
+              16–19 Kasım 2026 tarihlerinde Fuar İzmir'de düzenlenen NATO Edge 2026 konferansında COEN MICE bünyesinde operasyon görevlisi olarak yer aldım. Uluslararası delegelerin yönlendirilmesinin yanı sıra, yabancı katılımcılar ile sağlık ekipleri ve emniyet birimleri arasında anlık İngilizce–Türkçe irtibat çevirisi desteği sağladım.
+            </p>
+            <div class="glossary-strip">
+              <span class="glossary-chip" data-i18n="portfolio.p4.tag1">İrtibat Çevirisi (EN ↔ TR)</span>
+              <span class="glossary-chip" data-i18n="portfolio.p4.tag2">Saha &amp; Operasyon Koordinasyonu</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         E. TOOLS & TECH STACK (ARAÇLAR)
+         ========================================================= -->
+    <section id="tools" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="tools.kicker">TEKNOLOJİ VE KALİTE GÜVENCESİ</span>
+          <h2 class="section-title" data-i18n="tools.title">Araçlar ve Çeviri Teknolojileri</h2>
+        </div>
+
+        <div class="tools-grid">
+          <!-- Tool 1: Phrase (Memsource) -->
+          <article class="surface-card tool-card">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
+                <rect x="4" y="4" width="40" height="40" rx="10" stroke="var(--accent-sky)" stroke-width="1.8" fill="var(--tint-bg)" />
+                <path d="M16 17h10a6 6 0 0 1 0 12H16V17zm0 12v6" stroke="var(--accent-cyan)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="tool-title">Phrase (Memsource)</h3>
+            <p class="tool-desc" data-i18n="tools.t1.desc">
+              Çeviri belleği (TM) ve terimce (TB) yönetimiyle kapsamlı projelerde terminoloji tutarlılığını koruyor, otomatik kalite kontrolleriyle (QA) hatasız teslimat sağlıyorum.
+            </p>
+            <ul class="tool-bullets">
+              <li data-i18n="tools.t1.b1">Translation Memory (TM) segment eşleştirme</li>
+              <li data-i18n="tools.t1.b2">TermBase (TB) onaylı terim zorunluluğu</li>
+              <li data-i18n="tools.t1.b3">Tag, sayı ve noktalama QA denetimi</li>
+            </ul>
+          </article>
+
+          <!-- Tool 2: Subtitle Edit -->
+          <article class="surface-card tool-card">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
+                <rect x="4" y="4" width="40" height="40" rx="10" stroke="var(--accent-sky)" stroke-width="1.8" fill="var(--tint-bg)" />
+                <path d="M12 28h4l3-9 4 14 4-11 3 6h6" stroke="var(--accent-cyan)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="tool-title">Subtitle Edit</h3>
+            <p class="tool-desc" data-i18n="tools.t2.desc">
+              Ses dalga formu üzerinden hassas zaman kodlaması yapıyor, okuma hızı (CPS/CPL) sınırlarını optimize ederek SRT ve ASS formatlarında akıcı altyazılar hazırlıyorum.
+            </p>
+            <ul class="tool-bullets">
+              <li data-i18n="tools.t2.b1">Waveform &amp; shot-change zaman kodlama</li>
+              <li data-i18n="tools.t2.b2">CPS / CPL okuma hızı ve satır kırılımı ayarı</li>
+              <li data-i18n="tools.t2.b3">SRT, ASS ve WebVTT temiz dışa aktarım</li>
+            </ul>
+          </article>
+
+          <!-- Tool 3: Terminology & Localization QA -->
+          <article class="surface-card tool-card">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
+                <rect x="4" y="4" width="40" height="40" rx="10" stroke="var(--accent-sky)" stroke-width="1.8" fill="var(--tint-bg)" />
+                <path d="M16 24l5 5 11-11" stroke="var(--accent-cyan)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="tool-title" data-i18n="tools.t3.title">Terminoloji &amp; Yerelleştirme QA</h3>
+            <p class="tool-desc" data-i18n="tools.t3.desc">
+              İki dilli terimceler oluşturuyor, arayüz (UI) karakter sınırlarına ve yer tutucu değişkenlere dikkat ederek çok aşamalı kültürel uyarlama ve son okuma süreçleri yürütüyorum.
+            </p>
+            <ul class="tool-bullets">
+              <li data-i18n="tools.t3.b1">Çift dilli sözlük ve stil kılavuzu derleme</li>
+              <li data-i18n="tools.t3.b2">UI metin uzunluğu ve değişken (regex/tag) kontrolü</li>
+              <li data-i18n="tools.t3.b3">Kültürel uyarlama (transcreation) ve son okuma</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         F. CONTACT (İLETİŞİM)
+         ========================================================= -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="contact.kicker">BİRLİKTE ÇALIŞALIM</span>
+          <h2 class="section-title" data-i18n="contact.title">İletişim</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle">
+            Oyun yerelleştirme, hukuk çevirisi veya altyazı projeleriniz için doğrudan ulaşabilir ya da teklif formunu doldurabilirsiniz.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Direct Contact & Visual Map Card -->
+          <div class="contact-info-col">
+            <div class="surface-card direct-contact-card">
+              <h3 class="card-heading" data-i18n="contact.directTitle">Doğrudan İletişim</h3>
+
+              <div class="contact-list">
+                <div class="contact-row">
+                  <span class="contact-icon" aria-hidden="true">@</span>
+                  <div>
+                    <span class="contact-label" data-i18n="contact.emailLabel">E-posta</span>
+                    <a href="mailto:gokdagokan1@gmail.com" class="contact-value-link">
+                      gokdagokan1@gmail.com
+                    </a>
+                  </div>
+                </div>
+
+                <div class="contact-row">
+                  <span class="contact-icon" aria-hidden="true">⌖</span>
+                  <div>
+                    <span class="contact-label" data-i18n="contact.locationLabel">Konum</span>
+                    <span class="contact-value">Manisa / İzmir, Türkiye</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-social-actions">
+                <a
+                  href="https://www.linkedin.com/in/okan-g%C3%B6kda%C4%9F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-linkedin"
+                >
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                  <span data-i18n="contact.linkedinBtn">LinkedIn Profilini Görüntüle</span>
+                </a>
+                <a href="mailto:gokdagokan1@gmail.com" class="btn btn-outline">
+                  <span data-i18n="contact.mailBtn">E-posta Gönder</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Stylized İzmir / Manisa Location Visual Card -->
+            <div class="surface-card map-visual-card">
+              <div class="map-visual-header">
+                <span class="map-pin-badge">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span>İzmir &amp; Manisa, Türkiye</span>
+                </span>
+                <span class="map-coords">38.4237° N, 27.1428° E</span>
+              </div>
+              <div class="map-canvas" aria-hidden="true">
+                <svg viewBox="0 0 400 160" width="100%" height="140" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="var(--border-subtle)" stroke-width="1" />
+                    </pattern>
+                    <radialGradient id="radar" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" class="radar-stop-start" stop-opacity="0.32" />
+                      <stop offset="100%" class="radar-stop-end" stop-opacity="0" />
+                    </radialGradient>
+                  </defs>
+                  <rect width="400" height="160" fill="var(--bg-deep)" />
+                  <rect width="400" height="160" fill="url(#grid)" />
+                  <path d="M0 115 Q90 85 170 98 T310 72 T400 84" stroke="var(--border-strong)" stroke-width="1.5" fill="none" />
+                  <path d="M40 160 Q140 110 215 80 T370 25" stroke="var(--border-subtle)" stroke-width="1" stroke-dasharray="4 4" fill="none" />
+                  <circle cx="205" cy="82" r="48" fill="url(#radar)" />
+                  <circle cx="205" cy="82" r="24" stroke="var(--border-strong)" stroke-width="1" fill="none" />
+                  <circle cx="205" cy="82" r="5.5" fill="var(--accent-cyan)" />
+                  <circle cx="242" cy="60" r="3.5" fill="var(--accent-sky)" />
+                  <text x="166" y="106" fill="var(--text-primary)" font-size="11" font-weight="600" font-family="Inter, sans-serif">İzmir</text>
+                  <text x="252" y="64" fill="var(--text-secondary)" font-size="10" font-family="Inter, sans-serif">Manisa</text>
+                </svg>
+              </div>
+              <p class="map-caption" data-i18n="contact.mapCaption">
+                Uzaktan (remote) küresel projeler ve İzmir / Manisa içi saha görevleri için uygun · UTC+3
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column: Project Inquiry Form -->
+          <div class="surface-card form-card">
+            <h3 class="card-heading" data-i18n="contact.formTitle">Proje Teklifi ve İletişim Formu</h3>
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="sender-name" data-i18n="form.nameLabel">Ad Soyad / Kurum *</label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  required
+                  autocomplete="name"
+                  placeholder="Örn. Ayşe Yılmaz / Studio Nova"
+                  data-i18n-placeholder="form.namePlaceholder"
+                />
+                <span class="field-error" id="error-name" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-email" data-i18n="form.emailLabel">E-posta Adresi *</label>
+                <input
+                  type="email"
+                  id="sender-email"
+                  name="email"
+                  required
+                  autocomplete="email"
+                  placeholder="ornek@kurum.com"
+                  data-i18n-placeholder="form.emailPlaceholder"
+                />
+                <span class="field-error" id="error-email" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="service-type" data-i18n="form.serviceLabel">Hizmet Türü *</label>
+                <select id="service-type" name="service" required>
+                  <option value="" disabled selected data-i18n="form.serviceDefault">Bir hizmet seçin...</option>
+                  <option value="Oyun Yerelleştirmesi" data-i18n="form.serviceGame">Oyun Yerelleştirmesi</option>
+                  <option value="Hukuk & Resmi Belge Çevirisi" data-i18n="form.serviceLegal">
+                    Hukuk &amp; Resmi Belge Çevirisi
+                  </option>
+                  <option value="Altyazı Çevirisi" data-i18n="form.serviceSub">Altyazı Çevirisi</option>
+                  <option value="Diğer" data-i18n="form.serviceOther">Diğer</option>
+                </select>
+                <span class="field-error" id="error-service" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="project-details" data-i18n="form.detailsLabel">
+                  Proje Detayları &amp; Tahmini Kelime Sayısı *
+                </label>
+                <textarea
+                  id="project-details"
+                  name="details"
+                  rows="4"
+                  required
+                  placeholder="Proje kapsamı, dosya formatı, hedef teslim tarihi ve tahmini kelime/dakika bilgisini paylaşın..."
+                  data-i18n-placeholder="form.detailsPlaceholder"
+                ></textarea>
+                <span class="field-error" id="error-details" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" data-i18n="form.submitBtn">
+                Teklif Talebi Gönder
+              </button>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>OKAN GÖKDAĞ</strong>
+        <span data-i18n="footer.role">EN⇄TR Çevirmen &amp; Yerelleştirme Uzmanı</span>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:gokdagokan1@gmail.com">gokdagokan1@gmail.com</a>
+        <a
+          href="https://www.linkedin.com/in/okan-g%C3%B6kda%C4%9F"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>
+        <a href="#top" data-i18n="footer.backToTop">Yukarı Çık ↑</a>
+      </div>
+      <p class="footer-copy" data-i18n="footer.copy">
+        © 2026 Okan Gökdağ. Tüm hakları saklıdır.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
